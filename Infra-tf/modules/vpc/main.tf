@@ -25,8 +25,8 @@ module "vpc" {
   }
 
   tags = {
-    terraform   = true
-    name        = var.project
+    Managedby   = "terraform"
+    Project     = var.project
     environment = var.env
   }
 }
