@@ -22,3 +22,9 @@ variable "aws_account_id" {
   description = "Account ID"
   type        = string
 }
+
+variable "github_repo" {
+  description = "github username or organization"
+  type        = string
+  default     = "Bhargav863/zenpharma"
+}
